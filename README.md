@@ -2,7 +2,7 @@
 
 **Data & Business Analyst** | Astrophysics Graduate → Rigorous by Nature | MBA in Business Analytics
 
-I started out mapping the universe. My B.S. in Astronomy and Astrophysics trained me to extract signal from noise — working with incomplete, high-dimensional data long before "data analyst" was my job title. Now I apply that same rigor to business problems.
+I started out mapping the universe. My B.S. in Astronomy and Astrophysics trained me to extract signal from noise working with incomplete, high-dimensional data long before "data analyst" was my job title. Now I apply that same rigor to business problems.
 
 📍 Indiana, PA & Westbury, NY · Open to remote
 🎓 MBA in Business Analytics, 4.0 GPA — Indiana University of Pennsylvania
