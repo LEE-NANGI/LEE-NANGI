@@ -59,12 +59,6 @@ Machine learning system for Swahili audio classification using neural networks, 
 
 ---
 
-## 🎯 What I'm Looking For
-
-Data Analyst, Business Analyst, and AI Engineer roles. Especially drawn to teams building AI systems that have to work in production, not just in a demo.
-
----
-
 ## 📫 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/nangi-mugira-b84713162)
